@@ -1,0 +1,317 @@
+/* =========================================
+   ESTILOS GENERALES DE GAMESTORE
+   ========================================= */
+:root {
+  --fondo: #0b0b14;
+  --fondo-secundario: #121222;
+  --morado: #8b5cf6;
+  --morado-claro: #a78bfa;
+  --texto: #f4f4f8;
+  --texto-suave: #b7b7c8;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  margin: 0;
+  padding-top: 70px;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.text-purple {
+  color: var(--morado-claro) !important;
+}
+
+/* NAVBAR */
+.navbar-gamestore {
+  background: rgba(10, 10, 20, 0.97);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.25);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+  letter-spacing: -1px;
+}
+
+.navbar-gamestore .nav-link {
+  color: #e7e7ef;
+  margin: 0 7px;
+}
+
+.navbar-gamestore .nav-link:hover,
+.dropdown-item:hover {
+  color: var(--morado-claro);
+}
+
+.dropdown-menu-dark {
+  background: #171727;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.btn-purple {
+  background: var(--morado);
+  color: #fff;
+  border: 1px solid var(--morado);
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.btn-purple:hover {
+  background: #7442df;
+  border-color: #7442df;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.btn-outline-purple {
+  color: var(--morado-claro);
+  border: 1px solid var(--morado);
+}
+
+.btn-outline-purple:hover {
+  background: var(--morado);
+  color: #fff;
+}
+
+/* CARRUSEL */
+.hero-section {
+  background: #090911;
+}
+
+.hero-img {
+  height: 590px;
+  object-fit: cover;
+  filter: brightness(0.42);
+}
+
+.carousel-caption {
+  top: 50%;
+  bottom: auto;
+  left: 12%;
+  right: 12%;
+  transform: translateY(-50%);
+  text-align: left;
+  max-width: 720px;
+}
+
+.eyebrow {
+  color: var(--morado-claro);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.carousel-caption h1,
+.carousel-caption h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.carousel-caption p {
+  color: #e0e0e9;
+  font-size: 1.1rem;
+  max-width: 560px;
+}
+
+/* INTRODUCCIÓN Y TÍTULOS */
+.intro-section {
+  padding-top: 75px;
+  padding-bottom: 35px;
+}
+
+.section-title {
+  color: var(--texto);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  margin-top: 8px;
+}
+
+.section-description {
+  color: var(--texto-suave);
+  max-width: 700px;
+  margin: 12px auto 0;
+  line-height: 1.7;
+}
+
+/* TARJETAS DE PRODUCTOS */
+.products-section {
+  padding-top: 45px;
+  padding-bottom: 85px;
+}
+
+.game-card {
+  overflow: hidden;
+  background: var(--fondo-secundario);
+  color: var(--texto);
+  border: 1px solid rgba(167, 139, 250, 0.16);
+  border-radius: 14px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--morado);
+}
+
+.game-card .card-img-top 
+ .game-card .card-img-top {
+  width: 100%;
+  height: auto;          
+  aspect-ratio: 2 / 3;   
+  object-fit: cover;
+}
+
+.game-card .card-body {
+  padding: 20px;
+}
+
+.game-card .card-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.game-card .card-text {
+  color: var(--texto-suave);
+  line-height: 1.6;
+}
+
+.badge-platform {
+  color: #d9ccff;
+  background: rgba(139, 92, 246, 0.2);
+}
+
+.badge-genre {
+  color: #a5e6ff;
+  background: rgba(14, 165, 233, 0.16);
+}
+
+.game-price {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.cart-summary {
+  color: var(--texto-suave);
+  background: #171727;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 9px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+}
+
+.cart-summary strong {
+  color: var(--morado-claro);
+}
+
+/* FOOTER */
+.footer-gamestore {
+  background: #07070e;
+  border-top: 1px solid rgba(139, 92, 246, 0.25);
+  padding: 55px 0 0;
+}
+
+.footer-brand {
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.footer-heading {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.footer-text {
+  color: var(--texto-suave);
+  line-height: 1.7;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--texto-suave);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--morado-claro);
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-links a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  color: #fff;
+  background: #191929;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.social-links a:hover {
+  background: var(--morado);
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+  color: #9292a5;
+  font-size: 0.9rem;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 767.98px) {
+  .hero-img {
+    height: 440px;
+  }
+
+  .carousel-caption {
+    left: 13%;
+    right: 13%;
+  }
+
+  .carousel-caption p {
+    font-size: 0.95rem;
+  }
+
+  .intro-section {
+    padding-top: 55px;
+  }
+
+  .products-section {
+    padding-bottom: 55px;
+  }
+
+  .cart-summary {
+    width: 100%;
+  }
+}
